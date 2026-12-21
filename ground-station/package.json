@@ -1,0 +1,15 @@
+{
+  "name": "madar1-ground-station",
+  "version": "1.0.0",
+  "description": "MADAR-1 CubeSat ground station dashboard: radar detection, image verification, telemetry and commanding",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "start:env": "node --env-file=.env server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
