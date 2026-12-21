@@ -1,0 +1,21 @@
+# secrets - never commit these
+firmware/common/secrets.h
+**/secrets.h
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# build output and editor files
+.pio/
+.vscode/
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# ground station runtime data (received packets and photos)
+ground-station/data/
+*.log
